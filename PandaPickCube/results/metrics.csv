@@ -1,0 +1,6 @@
+experiment,training_iterations_planned,mean_reward,grasps,successes,episodes,success_rate,training_minutes,seed_training_environment,seed_evaluation
+baseline,1001,1251.71,10,10,10,1.00,97.1,1,42
+max_iters_500,500,704.64,0,0,10,0.00,45.6,1,42
+box_target_strong,1001,1064.77,0,0,10,0.00,93.1,1,42
+qpos_strong,1001,4509.20,0,0,10,0.00,80.1,1,42
+no_floor_collision_2_5,1001,1674.77,10,10,10,1.00,93.9,1,42

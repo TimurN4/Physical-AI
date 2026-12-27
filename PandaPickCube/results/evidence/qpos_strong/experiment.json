@@ -1,0 +1,13 @@
+{
+  "environment": "PandaPickCube",
+  "device": "cuda:0",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "reward_scales": {
+    "gripper_box": 4.0,
+    "box_target": 8.0,
+    "robot_target_qpos": 30.0,
+    "no_floor_collision": 0.25
+  }
+}
